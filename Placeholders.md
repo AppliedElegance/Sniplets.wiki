@@ -51,7 +51,7 @@ A variety of placeholders can be used as replacement fields when pasting or send
 - `$[PATH]`: Automaticaly replaced with the full path to the sniplet separated with a slash ('/')
 - `$[PATH( > )]`: The full path to the sniplet separated with custom text (' > ' in this case)
 
-## Simplified Date & Time Placeholders
+## Date & Time Placeholders
 
 > The full, long, medium and short keywords can be used as shorthands to format dates & times in your browser's locale.
 

@@ -16,7 +16,7 @@ Will shrink long sniplets to a maximum of 7 lines when not editing them. Turning
 
 > off by default
 
-Will show an additional url field underneath sniplets where a source page can be input. While source page urls [can be saved automatically](#Snipping), they can also be added or updated manually
+Will show an additional url field underneath sniplets where a source page can be input. While [source page urls can be saved automatically](#save-page-url-as-source), they can also be added or updated manually
 
 ## Remember last open folder
 

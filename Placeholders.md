@@ -1,4 +1,4 @@
-A variety of placeholders can be used as replacement fields when pasting or sending sniplets to the clipboard. For Clippings compatibility, including `[NUSUBST]` at the beginning of the sniplet's name will disable processing placeholders and will paste them as-is.
+A variety of placeholders can be used as replacement fields when pasting or sending sniplets to the clipboard. For Clippings compatibility, including `[NUSUBST]` at the beginning of the sniplet's name will disable processing placeholders and will paste them as is.
 
 # Clippings Compatibility
 
@@ -15,10 +15,10 @@ All [Clippings placeholders](https://aecreations.io/clippings/placeholders.php) 
 These placeholders are replaced automatically.
 
 - `$[NAME]`: The name of the sniplet as shown in the list
-- `$[FOLDER]`: The name of the folder containing the Sniplet
+- `$[FOLDER]`: The name of the folder containing the sniplet
 - `$[HOSTAPP]`: The application name (Edge or Chrome) and version of your browser
 - `$[UA]`: The full User Agent string your browser uses to identify itself
-- `$[PATH]`: Automaticaly replaced with the full path to the sniplet separated with a slash ('/')
+- `$[PATH]`: Automatically replaced with the full path to the sniplet separated with a slash ('/')
 - `$[PATH( > )]`: The full path to the sniplet separated with custom text (' > ' in this case)
 
 > [!WARNING]
@@ -93,7 +93,7 @@ Clippings introduced a new keyword in v7 which inlines another clipping's plain 
 
 - `$[CLIPPING(Name)]`: Copy the text content of the first sniplet found named with the requested *Name* into the placeholder's position before processing and inserting the sniplet
 
-In order to provide recursion so that placeholders can inline other placeholders, the keyword `SNIPLET` can instead be used with two options: either round or curly braces. The first functions like the `CLIPPING` keyword except that it's recursive, and the second allows for more advanced preprocessing.
+In order to provide recursion so that placeholders can inline other placeholders, the keyword `SNIPLET` can instead be used with two options: either round or curly braces. The first functions like the `CLIPPING` keyword except that it's recursive, and the second allows for more advanced pre-processing.
 
 - `$[SNIPLET(Name)]`: Recursively inline the plain text content of the first sniplet found with the requested *Name*, stopping in case of loopbacks
 - `$[SNIPLET{Name}]`: Fully process the first sniplet found with the requested *Name*, replacing the placeholder with the result
@@ -122,7 +122,7 @@ These placeholders will begin with a default value and automatically be incremen
 - `#[COUNTER(0)]`: A counter with the name *COUNTER* which is replaced with its current value and then increased by the number in parentheses (0, or no increment, in this case)
 
 > [!TIP]
-> Any positive or negative real number, including decimal numbers, are accepted for incrementation. If you want a counter to start with 0.1 and increment by 0.1 each time, add `$[i(0.1)]` to your sniplet and copy it to clipboard, then open counter management and set the current value of i to 0.1.
+> Any positive or negative real number, including decimal numbers, are accepted for incrementation. If you want a counter to start with 0.1 and increment by 0.1 each time, add `$[i(0.1)]` to your sniplet and copy it to clipboard, then open counter management and set the current value of *i* to 0.1.
 
 > [!IMPORTANT]
 > Sniplets increments counters the same way as Clippings: each time it's encountered. This means if a counter appears twice in a sniplet, it will be incremented twice each time the sniplet is used. The ability to control incrementation was implemented to overcome this. By adding `(0)` to all instances except the last, the same number will be used throughout the sniplet and incremented once per sniplet use instead.

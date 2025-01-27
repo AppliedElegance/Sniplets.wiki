@@ -103,7 +103,12 @@ Remove all counters from memory, effectively resetting them to the default value
 
 ## Use data compression
 
-Compress folder and sniplet data to maximize the number that can be synced to the cloud. Compression allows for up to 10x more data, so turning this setting off may disable sync depending on how much you have saved. Backing up your data is advised before changing this setting.
+> on by default
+
+Compress folder and sniplet data to maximize the number that can be synced to the cloud. Potentially slower, but not by much and compression allows for up to 10x more data.
+
+> [!CAUTION]
+> Turning this setting off may disable sync depending on how much you have saved. Backing up your data is advised before changing this setting.
 
 ## Clear saved sources
 
@@ -111,7 +116,10 @@ Remove all saved source URLs from sniplets.
 
 ## Clear all data & settings
 
-Remove all data from the extension and reset settings to their defaults. Note that this action will not remove sniplets stored locally on other browsers that are signed in with the same user profile.
+Remove all data from the extension and reset settings to their defaults.
+
+> [!IMPORTANT]
+> Any synchronized browsers that are using local storage will not lose their local data. If switching to sync storage, an option will be show to replace any synced data with the local data, or discard the local data in favour of what is already being synced.
 
 # Backups
 
@@ -133,7 +141,10 @@ Add all folders and sniplets found in the backup file to the current list (may r
 
 ## Restore data
 
-Replace the current folders and sniplets with those in a backup file. In addition to Sniplets' own backup files, Clippings backups will also be automatically recognized and restored.
+Replace the current folders and sniplets with those in a backup file.
+
+> [!TIP]
+> In addition to Sniplets' own backup files, Clippings backups in its default json format will also be automatically recognized and restored.
 
 # About
 

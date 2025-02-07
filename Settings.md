@@ -27,6 +27,12 @@ Remember the last folder you opened and reopen directly to it when next opening 
 
 Group Folders together in a separate section at the top of the list. Grouped folders can only be rearranged between them. Turning this setting off will allow individual folders to be arranged anywhere within the list.
 
+## Wrap editor lines
+
+> on by default
+
+Wrap long lines of text in the Sniplets manager's editor fields so it's not clipped. Turning this setting off will turn on horizontal scrolling instead for long lines and may be preferable for editing code blocks.
+
 ## Auto-resize editors
 
 > on by default
